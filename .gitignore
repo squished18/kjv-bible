@@ -11,3 +11,6 @@ local.properties
 
 # Local working files for building the audio packs (venv, timings, zips)
 .audio-work/
+
+# Python bytecode
+__pycache__/

@@ -1,0 +1,395 @@
+# Pronunciation fixes for regenerating the KJV audio with Kokoro (kokoro-onnx / espeak-ng).
+# word<TAB>phonemes<TAB>sounds like<TAB>status<TAB>why
+# Words match case-insensitively, except all-capital entries (GOD), which match only that form.
+# status: approved = checked by ear; recheck = corrected after review, not yet re-checked.
+Abihu	ɐbˈaɪhjuː	a-BYE-hyoo	approved	stress
+Abijah	ɐbˈaɪdʒə	a-BYE-jah	approved	stress
+Abimelech	ɐbˈɪməlˌɛk	a-BIM-e-lek	approved	read as "AB-eye-ml-etch"
+Abinadab	ɐbˈɪnədæb	a-BIN-a-dab	approved	stress
+Absalom	ˈæbsələm	AB-sa-lom	approved	stress
+Achaia	ɐkˈeɪə	a-KAY-ah	approved	ch read as in "church"
+Achish	ˈeɪkɪʃ	AY-kish	approved	ch read as in "church"
+acknowledgeth	ɐknˈɑːlɪdʒɪθ	ac-KNOWL-edge-eth	approved	ending read as "-it"
+Adonijah	ˌædənˈaɪdʒə	ad-o-NYE-jah	approved	stress
+agate	ˈæɡət	AG-it	approved	heard as "AG-ate"
+agates	ˈæɡəts	AG-its	approved	heard as "AG-ates"
+agreeth	ɐɡɹˈiːɪθ	a-GREE-eth	approved	one syllable short
+Ahaz	ˈeɪhæz	AY-haz	approved	vowel
+Ahaziah	ˌɑːhəzˈaɪə	ah-ha-ZYE-ah	approved	your note
+Ahijah	ɐhˈaɪdʒə	a-HYE-jah	approved	stress
+Ahikam	ɐhˈaɪkəm	a-HYE-kam	approved	stress
+Ahimaaz	ɐhˈɪmeɪæz	a-HIM-ay-az	approved	stress
+Ahimelech	ɐhˈɪməlɛk	a-HIM-e-lek	approved	read as "AH-hime-l-etch"
+Ahithophel	ɐhˈɪθəfɛl	a-HITH-o-fel	approved	stress
+Amalek	ˈæməlɛk	AM-a-lek	approved	stress
+Amalekites	ɐmˈɑːlɛkˌaɪts	am-AH-lek-ites	approved	your note
+Amaziah	ˌæməzˈaɪə	am-a-ZYE-ah	approved	vowel
+Amminadab	ɐmˈɪnədæb	a-MIN-a-dab	approved	stress
+Anah	ˈeɪnə	AY-nah	approved	vowel
+Ananias	ˌænənˈaɪəs	an-a-NYE-as	approved	stress
+Anathoth	ˈænəθɑːθ	AN-a-thoth	approved	stress
+answeredst	ˈænsɚdst	AN-swerdst	approved	read as "AN-swer-EDST"
+Apollos	ɐpˈɑːləs	a-POL-os	approved	ending
+appertain	ˌæpɚtˈeɪn	ap-per-TAIN	approved	stress
+appertained	ˌæpɚtˈeɪnd	ap-per-TAINED	approved	stress
+appertaineth	ˌæpɚtˈeɪnɪθ	ap-per-TAIN-eth	approved	stress
+ariseth	ɐɹˈaɪzəθ	a-RIZE-eth	approved	stress
+armoury	ˈɑːɹmɚɹi	AR-mor-ee	approved	vowel
+Aroer	ɐɹˈoʊɚ	a-RO-er	approved	stress
+Arphaxad	ɑːɹfˈæksæd	ar-FAX-ad	approved	stress
+Artaxerxes	ˌɑːɹtəɡzˈɜːksiːz	ar-tag-ZERK-seez	approved	stress
+Asahel	ˈæsəhɛl	AS-a-hel	approved	stress
+Asaph	ˈeɪsæf	AY-saf	approved	stress
+asswaged	ɐswˈeɪdʒd	a-SWAGED	approved	garbled
+Athaliah	ˌæθəlˈaɪə	ath-a-LYE-ah	approved	syllables
+athirst	ɐθˈɜːst	a-THIRST	approved	stress
+avengeth	ɐvˈɛndʒɪθ	a-VENGE-eth	approved	read as "a-VENG-eth"
+Baal	bˈeɪəl	BAY-al	approved	traditional reading
+Baalim	bˈeɪəlɪm	BAY-a-lim	approved	matches Baal
+Baasha	bˈeɪəʃə	BAY-a-sha	approved	vowel
+Balaam	bˈeɪləm	BAY-lam	approved	vowel
+baptizing	bæptˈaɪzɪŋ	bap-TIZE-ing	approved	stress
+Barnabas	bˈɑːɹnəbəs	BAR-na-bas	approved	stress
+Barzillai	bɑːɹzˈɪleɪaɪ	bar-ZIL-ay-eye	approved	stress
+Bashan	bˈeɪʃən	BAY-shan	approved	vowel
+basons	bˈeɪsənz	BAY-sons	approved	vowel
+Bathsheba	bæθʃˈiːbə	bath-SHEE-ba	approved	vowel
+bdellium	dˈɛliəm	DEL-ee-um	approved	b is silent
+beforetime	bᵻfˈɔːɹtaɪm	be-FORE-time	approved	extra syllable
+Belial	bˈiːliəl	BEE-lee-al	approved	stress
+belongest	bᵻlˈɔŋɪst	be-LONG-est	approved	read as "be-long-gest"
+Belteshazzar	bˌɛltɪʃˈæzɚ	bel-te-SHAZ-ar	approved	stress
+bereave	bɪɹˈiːv	be-REAVE	approved	read as "BEAR-eave"
+bereaved	bɪɹˈiːvd	be-REAVED	approved	read as "BEAR-eaved"
+bereaveth	bɪɹˈiːvɪθ	bih-REEV-eth	approved	read as "BEAR-eaveth" (matches your bereave fix)
+bethink	bɪθˈɪŋk	be-THINK	approved	stress
+Boaz	bˈoʊæz	BOH-az	approved	read as "Bose"
+brasen	bɹˈeɪzən	BRAY-zen	approved	read as "bray-sen"
+bringest	bɹˈɪŋɪst	BRING-est	approved	read as "bring-gest"
+calkers	kˈɔːkɚz	CAW-kers	approved	vowel, l silent
+calledst	kˈɔːlɛdst	CALL-edst	approved	re-check 4, approved in chat
+Canaanites	kˈeɪnənˌaɪts	KAY-nan-ites	approved	vowel
+careth	kˈɛɹɪθ	CAIR-eth	approved	read as "CAR-eth"
+chalcedony	kˈælsɪdˌoʊni	KAL-sih-doh-nee	approved	heard as "CHAL-sed-nee" (also said kal-SED-nee)
+Chaldeans	kældˈiːənz	kal-DEE-ans	approved	ch read as in "church"
+Chaldees	kˈældiːz	KAL-dees	approved	ch read as in "church"
+challengeth	tʃˈælɪndʒɪθ	CHAL-lenge-eth	approved	read as "chal-LENG-eth"
+chargest	tʃˈɑːɹdʒɪst	CHARGE-est	approved	g read as in "go"
+chastise	tʃæstˈaɪz	chas-TISE	approved	stress
+chastised	tʃæstˈaɪzd	chas-TISED	approved	stress
+chastiseth	tʃæstˈaɪzɪθ	chas-TISE-eth	approved	stress, s
+cherubims	tʃˈɛɹəbɪmz	CHER-u-bims	approved	vowel
+choosest	tʃˈuːzɪst	CHOOSE-est	approved	one syllable
+chooseth	tʃˈuːzɪθ	CHOOSE-eth	approved	one syllable
+clothest	klˈoʊðɪst	CLOTHE-est	approved	one syllable short
+cockatrice	kˈɑːkətɹɪs	COCK-a-trice	approved	read as "co-KAY-trice"
+comest	kˈʌmɪst	CUM-est	approved	read as "co-MEST"
+communed	kəmjˈuːnd	com-MUNED	approved	stress
+communing	kəmjˈuːnɪŋ	kuh-MYOO-ning	approved	heard as "KOM-yoo-ning" (matches your communed fix)
+coney	kˈoʊni	KOH-nee	approved	heard as "kuh-NYE"
+conies	kˈoʊniz	CO-nies	approved	read as "co-NIZE"
+coveredst	kˈʌvɚdst	COV-erdst	approved	read as "COV-er-EDST"
+covert	kˈʌvɚt	CUV-ert	approved	read as "co-VERT"
+coveteth	kˈʌvɪtɪθ	COV-et-eth	approved	read as "COV-eet-eth"
+criest	kɹˈaɪɪst	CRY-est	approved	read as "creest"
+cuckow	kˈʊkuː	CUCK-oo	approved	read as "CUCK-ow"
+darkeneth	dˈɑːɹkənɪθ	DARK-en-eth	approved	read as "dark-EEN-eth"
+declareth	dᵻklˈɛɹɪθ	de-CLAIR-eth	approved	read as "de-CLAR-eth"
+deliveredst	dᵻlˈɪvɚdst	de-LIV-erdst	approved	read as "de-LIV-er-EDST"
+denieth	dᵻnˈaɪɪθ	de-NY-eth	approved	read as "DEN-ee-eth"
+descry	dɪskɹˈaɪ	dih-SKRY	approved	heard as "dis-CRAY"
+desiredst	dɪzˈaɪɚdst	de-SIRE-dst	approved	read as "de-SIRE-EDST"
+despisest	dᵻspˈaɪzɪst	de-SPISE-est	approved	s read as "s"
+deviseth	dɪvˈaɪzɪθ	de-VISE-eth	approved	s read as "s"
+diest	dˈaɪɪst	DIE-est	approved	read as "deest"
+dishonoureth	dɪsˈɑːnɚɹɪθ	dis-ON-er-eth	approved	read as "dis-ON-urr-eth"
+doest	dˈuːɪst	DOO-est	approved	read as "dost"
+doeth	dˈuːɪθ	DOO-eth	approved	read as "doath"
+dost	dˈʌst	DUST	approved	traditional reading; read as "dahst"
+driedst	dɹˈaɪdst	DRYDST	approved	read as "dreedst"
+dromedaries	dɹˈɑːmədˌɛɹiz	DROM-e-dar-ies	approved	syllable dropped
+Ebed	ˈiːbɛd	EE-bed	approved	read as one syllable
+edifieth	ˈɛdɪfˌaɪɪθ	ED-i-fy-eth	approved	read as "ED-i-fee-eth"
+Edomites	ˈiːdəmˌaɪts	EE-dom-ites	approved	matches Edom
+effeminate	ɪfˈɛmɪnət	ih-FEM-ih-nit	approved	heard as "eff-EM-ih-nate"
+Elah	ˈiːlə	EE-lah	approved	stress
+Eleazar	ˌɛliˈeɪzɚ	el-ee-AY-zar	approved	stress
+Eliab	ᵻlˈaɪæb	e-LYE-ab	approved	vowel
+Eliakim	ᵻlˈaɪəkɪm	e-LYE-a-kim	approved	vowel
+Eliashib	ᵻlˈaɪəʃɪb	e-LYE-a-shib	approved	vowel
+Eliezer	ˌɛliˈiːzɚ	el-ee-EE-zer	approved	syllables
+Eliphaz	ˈɛlɪfæz	EL-i-faz	approved	stress
+Elishama	ᵻlˈɪʃəmə	e-LISH-a-ma	approved	stress
+Elkanah	ɛlkˈeɪnə	el-KAY-nah	approved	stress
+emboldeneth	ɛmbˈoʊldənɪθ	em-BOLD-en-eth	approved	read as "em-bold-EEN-eth"
+emerods	ˈɛmɚɹɑːdz	EM-er-ods	approved	read as "e-MUR-ods"
+enquirest	ɛŋkwˈaɪɚɹɪst	en-QUIRE-est	approved	one syllable short
+Ephah	ˈiːfə	EE-fah	approved	vowel
+Ephraim	ˈiːfɹiəm	EE-free-um	approved	read as "EF-rame"
+Esaias	ᵻzˈaɪəs	e-ZYE-as	approved	your note
+Esau	ˈiːsɔː	EE-saw	approved	read as "ESS-ow"
+eventide	ˈiːvəntˌaɪd	EVE-en-tide	approved	read as "e-VEN-tide"
+executedst	ˈɛksɪkjˌuːtɪdst	EX-e-cut-edst	approved	stress
+exerciseth	ˈɛksɚsˌaɪzɪθ	EX-er-cise-eth	approved	s read as "s"
+fellowservant	fˌɛloʊsˈɜːvənt	fel-low-SER-vant	approved	re-check 4, approved in chat
+fellowservants	fˌɛloʊsˈɜːvənts	fel-low-SER-vants	approved	re-check 4, approved in chat
+fillet	fˈɪlɪt	FIL-it	approved	read as "fil-LAY" (matches your fillets fix)
+filleted	fˈɪlɪtɪd	FIL-it-ed	approved	read as "fil-LAY-ed"
+fillets	fˈɪlɪts	FIL-lets	approved	read as "fil-LAY"
+firstling	fˈɜːstlɪŋ	FIRST-ling	approved	read as "fur-sling"
+firstlings	fˈɜːstlɪŋz	FIRST-lings	approved	read as "fur-slings"
+fleeth	flˈiːɪθ	FLEE-eth	approved	one syllable
+Forasmuch	fɔːɹ æz mˈʌtʃ	for AZ much	approved	you marked the first fix wrong without a note; this tries "as" said fully
+forbare	fɔːɹbˈɛɹ	for-BARE	approved	stress
+forbeareth	fɔːɹbˈɛɹɪθ	for-BEAR-eth	approved	stress
+forbearing	fɔːɹbˈɛɹɪŋ	for-BEAR-ing	approved	stress
+foreseeth	fɔːɹsˈiːɪθ	fore-SEE-eth	approved	one syllable short
+frameth	fɹˈeɪmɪθ	FRAME-eth	approved	one syllable
+froward	fɹˈoʊɚd	FRO-ward	approved	read as "FROW-erd"
+frowardness	fɹˈoʊɚdnəs	FRO-ward-ness	approved	matches froward
+gainsaying	ɡeɪnsˈeɪɪŋ	gain-SAY-ing	approved	stress
+Geba	ɡˈiːbə	GEE-ba	approved	g read as "j"
+Gedaliah	ɡˌɛdəlˈaɪə	ged-a-LYE-ah	approved	g read as "j"
+gerahs	ɡˈɪɹəz	GEER-ahs	approved	g read as "j"
+Gershom	ɡˈɜːʃəm	GUR-shom	approved	g read as "j"
+Gethsemane	ɡɛθsˈɛməni	geth-SEM-a-nee	approved	read as "GETH-si-main"
+Gibeah	ɡˈɪbiə	GIB-ee-a	approved	read as "JYE-ba"
+Gibeon	ɡˈɪbiən	GIB-ee-on	approved	read as "JYE-bon"
+gins	ɡˈɪnz	GINS	approved	g as in "go" (snares)
+GOD	ɡˈɑːd	GOD	approved	all-caps GOD ("the Lord GOD") is spelled out letter by letter
+goest	ɡˈoʊɪst	GO-est	approved	read as "ghost"
+Gomorrah	ɡəmˈɔːɹə	go-MOR-a	approved	stress
+gourd	ɡˈɔːɹd	GORD	approved	read as "GOORD", heard as "gud"
+gourds	ɡˈɔːɹdz	GORDZ	approved	heard as "gudz"
+grisled	ɡɹˈɪzəld	GRIZ-zled	approved	s read as "s"
+Hadarezer	hˌædəɹˈiːzɚ	had-ar-EE-zer	approved	stress
+Hamath	hˈɑːmæθ	HAH-math	approved	your note
+Hananiah	hˌænənˈaɪə	han-a-NYE-ah	approved	syllables
+Hanun	hˈeɪnən	HAY-nun	approved	vowel
+happeneth	hˈæpənɪθ	HAP-pen-eth	approved	read as "hap-EEN-eth"
+hardeneth	hˈɑːɹdənɪθ	HARD-en-eth	approved	read as "hard-EEN-eth"
+harlot	hˈɑːɹlət	HAR-lut	approved	heard as "HAR-lot" in all 126 uses
+harlots	hˈɑːɹləts	HAR-luts	approved	heard as "HAR-lots"
+Hashabiah	hˌæʃəbˈaɪə	hash-a-BYE-ah	approved	syllables
+hast	hˈæst	HAST	approved	read as "haste", even in "thou hast"
+hasteneth	hˈeɪsənɪθ	HAY-sen-eth	approved	read as "hay-SEEN-eth"
+Hazael	hˈeɪzeɪəl	HAY-zay-el	approved	syllables
+Hazor	hˈeɪzɔːɹ	HAY-zor	approved	ending
+hearkeneth	hˈɑːɹkənɪθ	HARK-en-eth	approved	read as "hark-EEN-eth"
+hereof	hɪɹˈʌv	here-OF	approved	stress
+hirest	hˈaɪɚɹɪst	HIRE-est	approved	one syllable short
+holpen	hˈoʊlpən	HOLE-pen	approved	vowel
+Hosea	hoʊzˈeɪə	ho-ZAY-a	approved	stress
+Hoshea	hoʊʃˈeɪə	ho-SHAY-ah	approved	your note
+hough	hˈɑːk	HOCK	approved	read as "ho"
+houghed	hˈɑːkt	HOCKED	approved	matches hough
+howbeit	haʊbˈiːɪt	how-BEE-it	approved	read as "HOW-bait"
+humbledst	hˈʌmbəldst	HUM-bledst	approved	read as "HUM-bleh-dst"
+Hushai	hjˈuːʃaɪ	HYOO-shye	approved	vowel
+idolater	aɪdˈɑːlətɚ	eye-DOL-a-ter	approved	read as "eye-DOL-ay-ter"
+idolaters	aɪdˈɑːlətɚz	eye-DOL-a-ters	approved	read as "eye-DOL-ay-ters"
+idolatrous	aɪdˈɑːlətɹəs	eye-DOL-uh-trus	approved	your note (2 Kings 23:5): read as "eye-DOL-AT-rus"
+impudent	ˈɪmpjʊdənt	IM-pu-dent	approved	stress
+increaseth	ɪŋkɹˈiːsəθ	in-CREASE-eth	approved	stress, as a verb
+inhabitest	ɪnhˈæbɪtɪst	in-HAB-it-est	approved	read as "in-HAB-ite-est"
+inhabiteth	ɪnhˈæbɪtɪθ	in-HAB-it-eth	approved	read as "in-HAB-ite-eth"
+inheriteth	ɪnhˈɛɹɪtɪθ	in-HER-it-eth	approved	read as "in-HER-ite-eth"
+inkhorn	ˈɪŋkhɔːɹn	INK-horn	approved	read as "in-KORN"
+insomuch	ˌɪnsoʊmˈʌtʃ	in-so-MUCH	approved	stress
+Issachar	ˈɪsəkˌɑːɹ	IS-a-kar	approved	ch read as in "church"
+Ithamar	ˈɪθəmɑːɹ	ITH-a-mar	approved	ending
+jearim	dʒˈiːəɹɪm	JEE-a-rim	approved	syllables (Kirjath-jearim)
+Jeduthun	dʒɪdˈuːθən	je-DOO-thun	approved	stress
+Jehiel	dʒɪhˈaɪəl	je-HIGH-el	approved	read as "JEH-heel"
+Jehoahaz	dʒɪhˈoʊəhæz	je-HOE-a-haz	approved	stress
+Jehoash	dʒɪhˈoʊæʃ	je-HOE-ash	approved	syllables
+Jehoiachin	dʒɪhˈɔɪəkɪn	je-HOY-a-kin	approved	ch, stress
+Jehoiada	dʒɪhˈɔɪədə	jeh-HOY-a-da	approved	stress
+Jehoiakim	dʒɪhˈɔɪəkɪm	je-HOY-a-kim	approved	stress
+Jehoram	dʒɪhˈɔːɹəm	je-HOR-am	approved	stress
+Jehoshaphat	dʒɪhˈoʊʃəfˌæt	jeh-HOE-sha-fat	approved	your note: long O, as in HOE (clip made after the pilot)
+Jeroham	dʒɪɹˈoʊhæm	je-RO-ham	approved	stress
+Joah	dʒˈoʊə	JOE-ah	approved	read as one syllable
+Joash	dʒˈoʊæʃ	JOE-ash	approved	one syllable
+Jotham	dʒˈɔːθəm	JAW-tham	approved	your note
+jubile	dʒˈuːbɪliː	JOO-bi-lee	approved	read as "JOO-bile"
+judgeth	dʒˈʌdʒɪθ	JUDGE-eth	approved	read as "judge-it"
+justifieth	dʒˈʌstɪfˌaɪɪθ	JUS-ti-fy-eth	approved	read as "JUS-ti-fee-eth"
+Kareah	kəɹˈiːə	ka-REE-ah	approved	stress
+Laban	lˈeɪbən	LAY-ban	approved	vowel
+Lachish	lˈɑːkɪʃ	LAH-kish	approved	your note
+Lamech	lˈɑːmɛk	LAH-mek	approved	ch read as in "church"
+Leah	lˈiːə	LEE-a	approved	one syllable
+leaveneth	lˈɛvənɪθ	LEV-en-eth	approved	read as "lev-EEN-eth"
+lentiles	lˈɛntɪlz	LEN-tils	approved	read as "LEN-tiles"
+Levi	lˈiːvaɪ	LEE-vye	approved	read as "LEV-ee"
+Levite	lˈiːvaɪt	LEE-vite	approved	matches Levites
+Levites	lˈiːvaɪts	LEE-vites	approved	read as "LEV-ites"
+liest	lˈaɪɪst	LIE-est	approved	read as "leest"
+lighteneth	lˈaɪtənɪθ	LIGHT-en-eth	approved	read as "light-EEN-eth"
+limiteth	lˈɪmɪtɪθ	LIM-it-eth	approved	read as "LIM-ite-eth"
+livest	lˈɪvɪst	LIV-est	approved	read as "lyvst"
+liveth	lˈɪvɪθ	LIV-eth	approved	read with a long i, one syllable
+lodgeth	lˈɑːdʒɪθ	LODGE-eth	approved	ending read as "-it"
+longsuffering	lˌɔŋsˈʌfɚɹɪŋ	long-SUF-fer-ing	approved	stress
+lothe	lˈoʊð	LOATHE	approved	vowel
+lothed	lˈoʊðd	LOATHED	approved	vowel
+Maachah	mˈeɪəkə	MAY-a-kah	approved	ch read as in "church"
+Maaseiah	mˌeɪəsˈiːə	may-a-SEE-ah	approved	syllables
+Machir	mˈeɪkɚ	MAY-ker	approved	ch read as in "church"
+Magdalene	mˈæɡdəlˌiːn	MAG-da-leen	approved	vowel
+Mahanaim	mˌeɪhənˈeɪɪm	may-ha-NAY-im	approved	syllables
+Mamre	mˈɑːmɹɛ	MAHM-reh	approved	your note
+Manasseh	mənˈæsə	ma-NASS-eh	approved	read as "MAN-a-say"
+Manoah	mənˈoʊə	ma-NO-ah	approved	read as "MAN-oh"
+Mattaniah	mˌætənˈaɪə	mat-a-NYE-ah	approved	syllables
+meddleth	mˈɛdlɪθ	MED-dleth	approved	read as "MED-elth"
+Melchisedec	mɛlkˈɪzədˌɛk	mel-KIZ-e-dek	approved	ch, stress
+Melchizedek	mɛlkˈɪzədˌɛk	mel-KIZ-e-dek	approved	ch, stress
+melech	mˈɛlɛk	MEL-ek	approved	ch read as in "church" (Ebed-melech)
+mene	mˈɛneɪ	MEN-ay	approved	re-check 4, approved in chat
+Mephibosheth	mɪfˈɪboʊʃɛθ	me-FIB-o-sheth	approved	stress
+Meshach	mˈiːʃæk	MEE-shak	approved	ch read as in "church"
+Meshullam	mɪʃˈʊləm	me-SHUL-am	approved	stress
+Methuselah	məθˈuːzələ	meth-OO-ze-la	approved	stress
+Midianites	mˈɪdiənˌaɪts	MID-ee-an-ites	approved	stress
+Mizpeh	mˈɪzpə	MIZ-peh	approved	ending
+moneychangers	mˈʌni tʃˈeɪndʒɚz	MON-ee-chang-ers	approved	re-check 4, approved in chat
+multipliedst	mˈʌltɪplˌaɪdst	MUL-ti-plydst	approved	read as "mul-ti-PLIDST"
+multiplieth	mˈʌltɪplˌaɪɪθ	MUL-ti-ply-eth	approved	read as "mul-ti-PLEE-eth"
+Naboth	nˈeɪbəθ	NAY-buth	approved	your note
+Nadab	nˈeɪdæb	NAY-dab	approved	vowel
+Nahash	nəhˈɑːʃ	na-HOSH	approved	your note
+Nahor	nˈeɪhɔːɹ	NAY-hor	approved	vowel
+nameth	nˈeɪmɪθ	NAME-eth	approved	one syllable
+Nebat	nˈiːbɑːt	NEE-baht	approved	your note
+Nebuchadnezzar	nˌɛbjʊkədnˈɛzɚ	neb-yoo-kad-NEZ-ar	approved	ch read as in "church"
+Nebuchadrezzar	nˌɛbjʊkədɹˈɛzɚ	neb-yoo-kad-REZ-ar	approved	ch read as in "church"
+Nethaneel	nɪθˈænɪəl	ne-THAN-ee-el	approved	stress
+Nethaniah	nˌɛθənˈaɪə	neth-a-NYE-ah	approved	syllables
+noisome	nˈɔɪzəm	NOI-zum	approved	re-check 4, approved in chat
+Obed	ˈoʊbɛd	OH-bed	approved	read as one syllable
+obeyedst	oʊbˈeɪdst	o-BAYDST	approved	read as "OHB-yedst"
+obeyeth	oʊbˈeɪɪθ	o-BAY-eth	approved	read as "OHB-yeth"
+oliveyards	ˈɑːlɪvjˌɑːɹdz	OL-ive-yards	approved	garbled
+openeth	ˈoʊpənəθ	OH-pen-eth	approved	stress
+Ophir	ˈoʊfɚ	OH-fer	approved	vowel
+opposest	əpˈoʊzɪst	op-POSE-est	approved	read as "OP-pose-est"
+opposeth	əpˈoʊzɪθ	op-POSE-eth	approved	read as "OP-pose-eth"
+pacifieth	pˈæsɪfˌaɪɪθ	PAC-i-fy-eth	approved	read as "PAC-i-fee-eth"
+pardoneth	pˈɑːɹdənɪθ	PAR-don-eth	approved	read as "PAR-dohn-eth"
+partaker	pɑːɹtˈeɪkɚ	par-TAKE-er	approved	matches partakers
+partakers	pɑːɹtˈeɪkɚz	par-TAY-kers	approved	stress; read as "PAR-day-kers"
+pate	pˈeɪt	PAYT (top of the head)	approved	heard as "pa-TAY", like the food
+paweth	pˈɔːɪθ	PAW-eth	approved	one syllable short
+Peor	pˈiːɔːɹ	PEE-or	approved	stress
+Perizzites	pˈɛɹɪzˌaɪts	PER-iz-zites	approved	stress
+Pharez	fˈɛɹɛz	FAIR-ez	approved	stress
+Philemon	faɪlˈiːmən	fye-LEE-mon	approved	read as "FILE-mun"
+Phinehas	fˈɪniəs	FIN-ee-as	approved	read as "FINE-has"
+plumbline	plˈʌmlaɪn	PLUM-line	approved	b is silent
+pomegranate	pˈɑːmɪɡɹˌænɪt	POM-ih-gran-it	approved	heard as "pom-ih-gran-ATE" in all 30 uses
+pomegranates	pˈɑːmɪɡɹˌænɪts	POM-ih-gran-its	approved	heard as "pom-ih-gran-ATES"
+pourtrayed	pɔːɹtɹˈeɪd	por-TRAYED	approved	stress
+prepareth	pɹɪpˈɛɹɪθ	pre-PAIR-eth	approved	read as "pre-PAR-eth"
+profiteth	pɹˈɑːfɪtɪθ	PROF-it-eth	approved	read as "PROF-ite-eth"
+prophesieth	pɹˈɑːfəsˌaɪɪθ	PROF-e-sy-eth	approved	matches prophesy
+prophesy	pɹˈɑːfəsˌaɪ	PROF-e-sigh	approved	the verb, not the noun "prophecy"
+prophesying	pɹˈɑːfəsˌaɪɪŋ	PROF-e-sy-ing	approved	matches prophesy
+proselyte	pɹˈɑːsəlˌaɪt	PROS-e-lyte	approved	syllable dropped
+proselytes	pɹˈɑːsəlˌaɪts	PROS-e-lytes	approved	syllable dropped
+provender	pɹˈɑːvəndɚ	PROV-en-der	approved	read as "PROOV-en-der"
+purgeth	pˈɜːdʒɪθ	PURGE-eth	approved	g read as in "go"
+purifieth	pjˈʊɹɪfˌaɪɪθ	PURE-i-fy-eth	approved	read as "PURE-i-fee-eth"
+purposeth	pˈɜːpəsɪθ	PUR-pose-eth	approved	one syllable short
+pursueth	pɚsˈuːɪθ	pur-SUE-eth	approved	one syllable short
+quickeneth	kwˈɪkənɪθ	QUICK-en-eth	approved	read as "quick-EEN-eth"
+quieteth	kwˈaɪətɪθ	KWY-et-eth	approved	swallowed to two syllables ("KWY-reth")
+Rahab	ɹˈeɪhæb	RAY-hab	approved	vowel
+Ramah	ɹˈɑːmə	RAH-mah	approved	your note
+Ramoth	ɹˈeɪməθ	RAY-muth	approved	your note
+rattleth	ɹˈætəlɪθ	RAT-tle-eth	approved	re-check 4, approved in chat
+Rechab	ɹˈiːkæb	REE-kab	approved	ch read as in "church"
+reckoneth	ɹˈɛkənɪθ	RECK-on-eth	approved	read as "RECK-own-eth"
+recompence	ɹˈɛkəmpɛns	REK-om-pense	approved	read as "re-com-PENCE"
+recompences	ɹˈɛkəmpɛnsᵻz	REK-om-pen-ses	approved	matches recompence
+refusedst	ɹᵻfjˈuːzdst	re-FUSEDST	approved	s read as "s"
+Rehoboam	ɹˌiːəbˈoʊəm	ree-a-BOH-am	approved	stress
+Remaliah	ɹˌɛməlˈaɪə	rem-a-LYE-ah	approved	syllables
+requirest	ɹᵻkwˈaɪɚɹɪst	re-QUIRE-est	approved	one syllable short
+requireth	ɹᵻkwˈaɪɚɹɪθ	re-QUIRE-eth	approved	one syllable short
+rereward	ɹˈiːɹɪwˌɔːɹd	RE-re-ward	approved	re-check 4, approved in chat
+revengeth	ɹᵻvˈɛndʒɪθ	re-VENGE-eth	approved	read as "re-VENG-eth"
+rie	ɹˈaɪ	RYE	approved	read as "ree"
+righteousnesses	ɹˈaɪtʃəsnəsᵻz	RIGHT-eous-nes-ses	approved	garbled
+risest	ɹˈaɪzɪst	RISE-est	approved	s read as "s"
+sabachthani	sæbækθˈɑːni	sa-bach-THAH-nee	approved	ch read as in "church"
+sacrificedst	sˈækɹɪfˌaɪstst	SAC-ri-ficedst	approved	read as "SAC-ri-fise-dst"
+saith	sˈɛθ	SETH	approved	traditional reading
+Sanballat	sɑːnbˈælət	sahn-BAL-at	approved	your note
+sanctifieth	sˈæŋktɪfˌaɪɪθ	SANC-ti-fy-eth	approved	read as "SANC-ti-fee-eth"
+satest	sˈætɪst	SAT-est	approved	read as "SAYT-est"
+satisfieth	sˈætɪsfˌaɪɪθ	SAT-is-fy-eth	approved	read as "SAT-is-fee-eth"
+scourgeth	skˈɜːdʒɪθ	SCOURGE-eth	approved	read as "scow-erg-eth"
+Seir	sˈiːɚ	SEE-er	approved	read as "sair"
+Selah	sˈiːlə	SEE-lah	approved	traditional reading; read as "SELL-a"
+Sennacherib	sənˈækɚɹɪb	sen-NAK-er-ib	approved	ch, stress
+sepulchre	sˈɛpəlkɚ	SEP-ul-ker	approved	vowel
+sepulchres	sˈɛpəlkɚz	SEP-ul-kers	approved	matches sepulchre
+serjeants	sˈɑːɹdʒənts	SAR-jeants	approved	read as "SUR-jeents"
+Shadrach	ʃˈædɹæk	SHAD-rak	approved	ch read as in "church"
+sharpeneth	ʃˈɑːɹpənɪθ	SHARP-en-eth	approved	read as "sharp-EEN-eth"
+Shelah	ʃɑːlˈɑː	shah-LAH	approved	your re-check note
+Shephatiah	ʃˌɛfətˈaɪə	shef-a-TYE-ah	approved	syllables
+shewbread	ʃˈoʊbɹɛd	SHOW-bread	approved	read as "shoo-bread"
+shewedst	ʃˈoʊdst	SHOWDST	approved	read as "SHYOO-edst"
+Shimei	ʃˈɪmiˌaɪ	SHIM-ee-eye	approved	read as "SHY-my"
+Shushan	ʃˈuːʃæn	SHOO-shan	approved	vowel
+Sihon	sˈaɪhɑːn	SYE-hon	approved	vowel
+Silas	sˈaɪləs	SYE-las	approved	read as "SEE-las"
+similitude	sɪmˈɪlɪtjˌuːd	si-MIL-i-tude	approved	stress
+Sisera	sˈɪsəɹə	SIS-er-a	approved	read as "SYE-sra"
+spareth	spˈɛɹɪθ	SPAIR-eth	approved	read as "SPAR-eth"
+strengtheneth	stɹˈɛŋθənɪθ	STRENGTH-en-eth	approved	read as "strength-EEN-eth"
+subdueth	sʌbdˈuːɪθ	sub-DUE-eth	approved	one syllable short
+subtil	sˈʌtəl	SUT-tle	approved	b is silent
+subtilly	sˈʌtəli	SUT-til-lee	approved	re-check 4, approved in chat
+subtilty	sˈʌtəlti	SUT-tle-ty	approved	b is silent
+supplieth	səplˈaɪɪθ	sup-PLY-eth	approved	read as "sup-PLEE-eth"
+tabor	tˈeɪbɚ	TAY-bor	approved	vowel
+tamar	tˈeɪmɑːɹ	TAY-mar	approved	vowel
+tenons	tˈɛnənz	TEN-ons	approved	vowel
+testifiedst	tˈɛstɪfˌaɪdst	TES-ti-fydst	approved	read as "TES-ti-fidst"
+testifieth	tˈɛstɪfˌaɪɪθ	TES-ti-fy-eth	approved	read as "TES-ti-fee-eth"
+thitherward	ðˈɪðɚwɚd	THITH-er-ward	approved	vowel
+Timotheus	tɪmˈoʊθiəs	ti-MO-thee-us	approved	vowel
+triest	tɹˈaɪɪst	TRY-est	approved	one syllable
+trieth	tɹˈaɪɪθ	TRY-eth	approved	one syllable
+troubledst	tɹˈʌbəldst	TROUB-ledst	approved	read as "TROUB-leh-dst"
+usest	jˈuːzɪst	YOOZ-est	approved	s read as in "use" the noun
+useth	jˈuːzɪθ	YOOZ-eth	approved	s read as in "use" the noun
+Uzziel	ʌzˈaɪəl	uz-ZYE-el	approved	stress
+visitest	vˈɪzɪtɪst	VIS-it-est	approved	read as "VIS-ite-est"
+visiteth	vˈɪzɪtɪθ	VIS-it-eth	approved	read as "VIS-ite-eth"
+void	vˈoɪd	VOID (rounder start)	approved	your choice, option A (Genesis 1:2)
+vomiteth	vˈɑːmɪtɪθ	VOM-it-eth	approved	read as "VOM-ite-eth"
+wakeneth	wˈeɪkənɪθ	WAKE-en-eth	approved	read as "wake-EEN-eth"
+warreth	wˈɔːɹɪθ	WAR-reth	approved	vowel
+wateredst	wˈɔːtɚdst	WA-terdst	approved	read as "WA-ter-EDST"
+weakeneth	wˈiːkənɪθ	WEAK-en-eth	approved	read as "weak-EEN-eth"
+wellbeloved	wˌɛlbɪlˈʌvɪd	well-be-LOV-ed	approved	stress
+whereof	wɛɹˈʌv	where-OF	approved	stress; read as "WAIR-off"
+whereto	wɛɹtˈuː	where-TO	approved	read as "WAIR-doh"
+withal	wɪðˈɔːl	with-AWL	approved	traditional reading
+withdrawest	wɪðdɹˈɔːɪst	with-DRAW-est	approved	one syllable short
+withdraweth	wɪðdɹˈɔːɪθ	with-DRAW-eth	approved	one syllable short
+writest	ɹˈaɪtɪst	WRITE-est	approved	one syllable short
+writeth	ɹˈaɪtɪθ	WRITE-eth	approved	one syllable short
+Zacchaeus	zækˈiːəs	zak-EE-us	approved	stress
+Zebah	zˈiːbə	ZEE-bah	approved	not marked in batch 3 (vowel)
+Zechariah	zˌɛkəɹˈaɪə	zek-a-RYE-a	approved	ch read as in "church"
+Zephaniah	zˌɛfənˈaɪə	zef-a-NYE-ah	approved	syllables
+Zerah	zˈɪɹə	ZEER-ah	approved	vowel
+Zerubbabel	zɪɹˈʌbəbəl	ze-RUB-a-bel	approved	stress
+Zidon	zˈaɪdən	ZYE-don	approved	vowel
+Zoar	zoʊˈɔːɹ	zoh-OR	approved	your note
