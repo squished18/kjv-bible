@@ -69,12 +69,25 @@ class Speaker:
                 continue
             run = text[start:m.start()]
             if run.strip():
-                out.append(self.k.tokenizer.phonemize(run))
+                out.append(self.run_phonemes(run, m.group()))
             out.append(f + ("z" if re.search(r"['’]s$", m.group()) else ""))
             start = m.end()
         if text[start:].strip():
             out.append(self.k.tokenizer.phonemize(text[start:]))
         return " ".join(p for p in out if p)
+
+    def run_phonemes(self, run, following):
+        """Phonemes for the text before a fixed word. Read on its own, the run's last word would be
+        sentence-final ("a" becomes the letter "AY", "to" becomes "too", "that" gets stressed), so it is
+        read with a word after it (the real one, else a stand-in) and that word's phonemes are dropped."""
+        ph = self.k.tokenizer.phonemize
+        if not re.search(r"[A-Za-zÆæ]\s*$", run):   # ends in punctuation: a pause comes anyway
+            return ph(run)
+        for word in (following, "thing"):
+            whole, alone = ph(run.rstrip() + " " + word).split(" "), ph(word)
+            if len(whole) > 1 and whole[-1] == alone:
+                return " ".join(whole[:-1])
+        return ph(run)
 
     def say(self, text, voice, speed):
         audio, sr = self.k.create(self.phonemes(text), voice=voice, speed=speed, lang="en-us", is_phonemes=True)
