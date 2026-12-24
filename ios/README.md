@@ -20,8 +20,10 @@ Tests: `xcodebuild test -project KJVBible.xcodeproj -scheme KJVBible -destinatio
 ## Installing on your own iPhone (free Apple ID)
 
 1. In Xcode, **Settings → Accounts**, add your Apple ID.
-2. Select the KJVBible target → **Signing & Capabilities** → Team: your name (Personal Team).
-   To keep it across `xcodegen generate`, put the team ID in `project.yml` (`DEVELOPMENT_TEAM`).
+2. Put your team ID in `ios/Local.xcconfig` (ignored by git), then run `xcodegen generate`:
+   `echo 'DEVELOPMENT_TEAM = ABCDE12345' > Local.xcconfig`. For a free Apple ID, the ID of your
+   Personal Team is shown in Xcode under **Settings → Accounts** (select the team), or pick the
+   team once under the target's **Signing & Capabilities** and copy it from there.
 3. On the iPhone: **Settings → Privacy & Security → Developer Mode** on (the phone restarts).
 4. Connect the iPhone, pick it as the run destination, and press Run.
 5. The first time, the iPhone asks you to trust the developer: **Settings → General →

@@ -21,3 +21,4 @@ ios/build/
 xcuserdata/
 DerivedData/
 ios/screenshots/
+ios/Local.xcconfig

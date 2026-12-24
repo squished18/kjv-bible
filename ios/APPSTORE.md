@@ -13,13 +13,17 @@ git clone https://github.com/squished18/kjv-bible.git
 cd kjv-bible/ios
 ```
 
-Edit `project.yml`:
+Create `ios/Local.xcconfig` with your team ID, which is shown on the Membership page of your Apple
+Developer account. Git ignores this file, so it stays on your Mac:
 
-- **`DEVELOPMENT_TEAM`**: set this to your team ID, which is shown on the Membership page of your
-  Apple Developer account. The repository leaves it empty.
-- **`PRODUCT_BUNDLE_IDENTIFIER`**: currently `io.github.squished18.kjvbible`. If App Store Connect
-  or Xcode says that identifier is not available to your team, change it here, for example by adding
-  `.ios` to the end. It does not have to match the Android app.
+```sh
+echo 'DEVELOPMENT_TEAM = ABCDE12345' > Local.xcconfig
+```
+
+The bundle ID is `PRODUCT_BUNDLE_IDENTIFIER` in `project.yml`, currently
+`io.github.squished18.kjvbible`. If App Store Connect or Xcode says that identifier is not available
+to your team, change it there, for example by adding `.ios` to the end. It does not have to match
+the Android app.
 
 Then generate the Xcode project, which is not kept in the repository:
 
@@ -28,7 +32,7 @@ xcodegen generate
 open KJVBible.xcodeproj
 ```
 
-Run `xcodegen generate` again after every change to `project.yml`.
+Run `xcodegen generate` again after every change to `project.yml` or `Local.xcconfig`.
 
 ## 2. Create the app in App Store Connect
 

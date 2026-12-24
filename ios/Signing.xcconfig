@@ -1,0 +1,10 @@
+// Build settings shared by every configuration.
+//
+// The signing team is not kept in the repository. To build for a device, create
+// ios/Local.xcconfig (ignored by git) containing your team ID, shown in Xcode → Settings →
+// Accounts or on the Membership page of your Apple Developer account:
+//
+//   DEVELOPMENT_TEAM = ABCDE12345
+//
+// then run `xcodegen generate` again.
+#include? "Local.xcconfig"
