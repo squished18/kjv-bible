@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct SearchView: View {
     let bible: Bible
@@ -15,7 +16,7 @@ struct SearchView: View {
         List {
             if let reference {
                 Section {
-                    Button { model.goTo(reference) } label: {
+                    Button { go(reference) } label: {
                         VStack(alignment: .leading, spacing: 4) {
                             Text("Go to \(bible.label(reference))").font(.headline)
                             if let text = bible.plainText(reference) {
@@ -31,7 +32,7 @@ struct SearchView: View {
                 let n = model.searchResults.count
                 Section {
                     ForEach(model.searchResults) { hit in
-                        Button { model.goTo(hit.ref) } label: {
+                        Button { go(hit.ref) } label: {
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(bible.label(hit.ref)).font(.subheadline.weight(.semibold)).foregroundStyle(palette.primary)
                                 Text(highlighted(hit.text, words)).font(scriptureFont(17)).foregroundStyle(palette.onBackground)
@@ -51,11 +52,17 @@ struct SearchView: View {
         .overlay { if model.searching { ProgressView() } }
         .searchable(text: $model.searchQuery, isPresented: $searchFocused,
                     placement: .navigationBarDrawer(displayMode: .always), prompt: "Search words or a reference")
-        .onSubmit(of: .search) { if let reference { model.goTo(reference) } }
+        .onSubmit(of: .search) { if let reference { go(reference) } }
         .autocorrectionDisabled()
         .textInputAutocapitalization(.never)
         .navigationTitle("Search")
         .navigationBarTitleDisplayMode(.inline)
+    }
+
+    /// Back to the reader at `ref`, closing the keyboard so it doesn't cover the verse.
+    private func go(_ ref: VerseRef) {
+        UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
+        model.goTo(ref)
     }
 
     private func highlighted(_ text: String, _ words: [String]) -> AttributedString {

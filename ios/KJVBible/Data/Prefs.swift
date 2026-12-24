@@ -19,8 +19,9 @@ struct Prefs {
 
     var lastPosition: ChapterID {
         get {
-            ChapterID(book: d.object(forKey: "last_book") as? Int ?? 0,
-                      chapter: d.object(forKey: "last_chapter") as? Int ?? 1)
+            // integer(forKey:) also reads numbers given as text, as launch arguments are.
+            ChapterID(book: d.object(forKey: "last_book") == nil ? 0 : d.integer(forKey: "last_book"),
+                      chapter: d.object(forKey: "last_chapter") == nil ? 1 : max(1, d.integer(forKey: "last_chapter")))
         }
         nonmutating set {
             d.set(newValue.book, forKey: "last_book")
@@ -29,7 +30,7 @@ struct Prefs {
     }
 
     var fontSize: Double {
-        get { d.object(forKey: "font_size") as? Double ?? 19 }
+        get { d.object(forKey: "font_size") == nil ? 19 : d.double(forKey: "font_size") }
         nonmutating set { d.set(newValue, forKey: "font_size") }
     }
 

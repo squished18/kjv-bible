@@ -131,10 +131,18 @@ king james,audio,scripture,holy,offline,verse,psalms,gospel,devotional,christian
 ### Screenshots
 
 App Store Connect needs iPhone screenshots at the 6.9-inch size (1320 × 2868). Because the app
-also runs on iPad, it needs 13-inch iPad screenshots too (2064 × 2752). The iPhone 17 Pro Max (or
-later Pro Max) and iPad Pro 13-inch simulators produce these sizes: in the Simulator app,
-**File → Save Screen** (⌘S). Good views to show are a chapter in the reader, audio playing with
-the verse highlighted, search results, the book list and the Sepia or Dark theme.
+also runs on iPad, it needs 13-inch iPad screenshots too (2064 × 2752). To make both sets, run:
+
+```sh
+./screenshots.sh
+```
+
+It runs a UI test (`KJVBibleUITests/ScreenshotTests.swift`) in iPhone 17 Pro Max and iPad Pro
+13-inch simulators and writes `screenshots/iphone-*.png` and `screenshots/ipad-*.png`, in this
+order: John 1 in the reader, John 3:16 playing aloud, Psalm 23 in the Dark theme, a search for
+"eternal life", the book list, and Settings over 1 Corinthians 13 in Sepia. Upload them in that
+order; the first three show in search results. The audio shot downloads John's recordings, so it
+needs an internet connection.
 
 To publish for iPhone only and skip iPad screenshots, set `TARGETED_DEVICE_FAMILY` to `"1"` in
 `project.yml`.

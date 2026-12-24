@@ -9,6 +9,8 @@ struct ReaderView: View {
     @State private var selected = Set<VerseRef>()
     @State private var showSettings = false
     @State private var copied = false
+    /// False while another screen (search, the book picker…) covers the reader.
+    @State private var visible = false
 
     var body: some View {
         ScrollView(.horizontal) {
@@ -18,6 +20,7 @@ struct ReaderView: View {
                         bible: bible,
                         chapter: bible.chapterIndex[p],
                         selected: $selected,
+                        active: visible,
                         onPrev: p > 0 ? { withAnimation { page = p - 1 } } : nil,
                         onNext: p < bible.chapterIndex.count - 1 ? { withAnimation { page = p + 1 } } : nil
                     )
@@ -30,7 +33,11 @@ struct ReaderView: View {
         .scrollPosition(id: $page)
         .scrollIndicators(.hidden)
         .background(palette.background)
-        .onAppear { page = bible.page(model.position) }
+        .onAppear {
+            visible = true
+            page = bible.page(model.position)
+        }
+        .onDisappear { visible = false }
         // Report swipes back to the model so the position is remembered.
         .onChange(of: page) { _, p in
             guard let p else { return }

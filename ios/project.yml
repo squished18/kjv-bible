@@ -63,6 +63,17 @@ targets:
         GENERATE_INFOPLIST_FILE: true
         BUNDLE_LOADER: $(TEST_HOST)
         TEST_HOST: $(BUILT_PRODUCTS_DIR)/KJVBible.app/KJVBible
+  # Takes the App Store screenshots; run by screenshots.sh, not part of the normal tests.
+  KJVBibleUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [KJVBibleUITests]
+    dependencies:
+      - target: KJVBible
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        TEST_TARGET_NAME: KJVBible
 schemes:
   KJVBible:
     build:
@@ -70,3 +81,10 @@ schemes:
         KJVBible: all
     test:
       targets: [KJVBibleTests]
+  KJVBibleScreenshots:
+    build:
+      targets:
+        KJVBible: all
+        KJVBibleUITests: [test]
+    test:
+      targets: [KJVBibleUITests]
