@@ -29,7 +29,8 @@ import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
 import kotlin.coroutines.resume
 
-data class DownloadState(val voice: Voice, val book: Int, val progress: Float)
+/** A book being fetched; [updating] when it replaces an older copy already on the device. */
+data class DownloadState(val voice: Voice, val book: Int, val progress: Float, val updating: Boolean = false)
 
 /**
  * Audio side of the view model: downloads books on demand, drives the PlaybackService through a
@@ -101,24 +102,36 @@ class AudioController(
         )
     }
 
-    /** Plays from [ref] to the end of its book (then carries on into the next), downloading first if needed. */
+    /**
+     * Plays from [ref] to the end of its book (then carries on into the next). First checks the
+     * release's manifest: a book not on the device is downloaded, and one with newer audio
+     * available is updated. Without a connection, a book already on the device plays as it is.
+     */
     fun playFrom(ref: VerseRef, voice: Voice) {
         playJob?.cancel()
         error = null
         playJob = scope.launch {
             val b = bible() ?: return@launch
             val book = ref.book
-            if (!store.isDownloaded(voice, book)) {
-                download = DownloadState(voice, book, 0f)
+            val have = store.isDownloaded(voice, book)
+            val latest = store.fetchManifest()?.get(store.zipName(voice, book))
+            val outdated = have && latest != null && latest.version > store.installedVersion(voice, book)
+            if (!have || outdated) {
+                download = DownloadState(voice, book, 0f, updating = have)
                 try {
-                    store.download(voice, book) { p -> scope.launch { download = DownloadState(voice, book, p) } }
+                    store.download(voice, book, latest) { p ->
+                        scope.launch { download = DownloadState(voice, book, p, updating = have) }
+                    }
                 } catch (e: CancellationException) {
                     download = null
                     throw e
                 } catch (e: Exception) {
                     download = null
-                    error = "Couldn't download ${b.books[book].name}: ${e.message ?: e.javaClass.simpleName}"
-                    return@launch
+                    // An update that fails just means playing the copy already on the device.
+                    if (!have) {
+                        error = "Couldn't download ${b.books[book].name}: ${e.message ?: e.javaClass.simpleName}"
+                        return@launch
+                    }
                 }
                 download = null
                 refreshDownloadedBytes()

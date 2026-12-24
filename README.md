@@ -74,6 +74,20 @@ python tools/package_audio.py --kokoro <kokoro folder> --timings .audio-work/tim
 `package_audio.py` also trims anything read after a chapter's last verse (the source text had a
 section heading after Malachi 4 and the Project Gutenberg licence after Revelation 22).
 
+### Updating published audio
+
+The release also holds `manifest.json`, listing each zip's version and SHA-256. Each time the app
+(1.2.0 and later) plays a book, it fetches the manifest and re-downloads the book if a newer version
+is listed; offline, or if the update fails, it plays the copy it already has. To publish new
+recordings, keep the zip names, then:
+
+```sh
+python tools/audio_manifest.py --zips .audio-work/zips \
+    --previous https://github.com/squished18/kjv-bible/releases/download/audio-v1/manifest.json
+gh release upload audio-v1 <changed zips> --clobber        # the zips first...
+gh release upload audio-v1 .audio-work/zips/manifest.json --clobber   # ...the manifest last
+```
+
 ## License
 
 The app's code is licensed under the GNU GPL v2; see [LICENSE](LICENSE). The KJV text is in the

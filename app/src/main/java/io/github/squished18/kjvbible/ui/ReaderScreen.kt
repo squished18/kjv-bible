@@ -490,7 +490,8 @@ private fun ReadingSettings(vm: AppViewModel) {
         when {
             download != null -> {
                 Text(
-                    "Downloading ${vm.bible?.books?.getOrNull(download.book)?.name ?: ""} (${download.voice.label})… " +
+                    (if (download.updating) "Updating " else "Downloading ") +
+                        "${vm.bible?.books?.getOrNull(download.book)?.name ?: ""} (${download.voice.label})… " +
                         "${(download.progress * 100).toInt()}%",
                     style = MaterialTheme.typography.bodySmall,
                 )
@@ -498,7 +499,7 @@ private fun ReadingSettings(vm: AppViewModel) {
             }
             error != null -> Text(error, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error)
             else -> Text(
-                "Audio downloads one book at a time the first time you play it.",
+                "Audio downloads one book at a time the first time you play it, and updates when newer recordings are published.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -539,7 +540,8 @@ private fun AudioBar(vm: AppViewModel, bible: Bible) {
                         .clickable(enabled = playing != null && download == null) { playing?.let { vm.goTo(it) } },
                 ) {
                     val (title, subtitle) = when {
-                        download != null -> "Downloading ${bible.books[download.book].name}…" to
+                        download != null -> (if (download.updating) "Updating ${bible.books[download.book].name} audio…"
+                            else "Downloading ${bible.books[download.book].name}…") to
                             "${download.voice.label} · ${(download.progress * 100).toInt()}%"
                         error != null -> "Audio unavailable" to error
                         else -> bible.label(playing!!) to (audio.nowPlayingVoice?.label ?: "")
