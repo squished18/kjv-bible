@@ -14,3 +14,9 @@ local.properties
 
 # Python bytecode
 __pycache__/
+
+# iOS: the Xcode project is generated from ios/project.yml
+ios/KJVBible.xcodeproj/
+ios/build/
+xcuserdata/
+DerivedData/

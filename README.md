@@ -90,5 +90,9 @@ gh release upload audio-v1 .audio-work/zips/manifest.json --clobber   # ...the m
 
 ## License
 
-The app's code is licensed under the GNU GPL v2; see [LICENSE](LICENSE). The KJV text is in the
-public domain (outside the UK, where Crown letters patent apply to printed copies).
+The app's code is licensed under the GNU GPL v2; see [LICENSE](LICENSE). An
+[additional permission](LICENSE-APPSTORE-EXCEPTION.md) allows it to be distributed through the
+App Store and similar app stores. The KJV text is in the public domain (outside the UK, where Crown
+letters patent apply to printed copies).
+
+The app collects no personal information; see the [privacy policy](PRIVACY.md).
